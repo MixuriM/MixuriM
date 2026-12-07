@@ -41,14 +41,16 @@ Aplicação web de gestão de cuidados de idosos que reúne três perfis (idoso,
 ### 🐧 Nexus OS
 
 <a href="https://github.com/MixuriM/nexus-os"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-nexus--os-181717?style=flat&logo=github&logoColor=white" alt="Repositório nexus-os" height="28"></a>
+<a href="https://github.com/MixuriM/nexus-os/releases/tag/v1.0.0-rc4"><img src="https://img.shields.io/badge/Release-v1.0.0--rc4-8a2be2?style=flat" alt="Release v1.0.0-rc4" height="28"></a>
 
 <img src="https://raw.githubusercontent.com/MixuriM/nexus-os/main/assets/logo-nexus-os.png" alt="Logo do Nexus OS" width="110" align="right">
 
-Distro Linux para laboratórios de redes definidas por software (SDN) e virtualização de funções de rede (NFV), uma remasterização do Debian 13 com live-build. É o Projeto Integrador da Uniso, em uma equipe de 6 que eu lidero. Integro e reviso os PRs do time. Em andamento (RC1 mais desktop).
+Distro Linux para laboratórios de redes definidas por software (SDN) e virtualização de funções de rede (NFV), uma remasterização do Debian 13 com live-build. É o Projeto Integrador da Uniso, em uma equipe de 6 que eu lidero. Integro e reviso os PRs do time. Release atual: **RC4** (`v1.0.0-rc4`, nov/2026), com ISO testada em QEMU/KVM, Hyper-V e hardware real (PC e notebook).
 
-- **Na ISO:** Open vSwitch, KVM/QEMU com libvirt, Docker, FRRouting, Containerlab e desktop XFCE
+- **Na ISO:** Open vSwitch, KVM/QEMU com libvirt, Docker, FRRouting, Containerlab e desktop XFCE em português
 - **Automação:** scripts de orquestração em Bash e 8 smoke tests que rodam dentro da ISO no QEMU
-- **Licença:** GPL-3.0
+- **Desempenho:** boot otimizado e medido, com a sessão gráfica pronta em cerca de 18 s no QEMU/KVM (2 vCPU)
+- **Licença:** GPL-3.0 ou posterior
 
 ## 🛠️ Stack e ferramentas
 
