@@ -4,7 +4,7 @@
 
 ### Olá, eu sou o Marcos 👾🕹️
 
-Estudante de Ciência da Computação na **Uniso** e de Desenvolvimento de Sistemas na **Etec Fernando Prestes**.<br>
+Estudante de Ciência da Computação na **Uniso** e técnico em Desenvolvimento de Sistemas pela **Etec Fernando Prestes**.<br>
 Foco em **backend e banco de dados**. Buscando estágio em TI em Sorocaba e região.
 
 <img src="https://img.shields.io/badge/Buscando-Est%C3%A1gio_em_TI-2ea44f?style=flat" alt="Buscando estágio em TI" height="28">
@@ -64,7 +64,7 @@ Distro Linux para laboratórios de redes definidas por software (SDN) e virtuali
 ## 📚 Formação e cursos
 
 - 🎓 **Ciência da Computação** - Uniso · 2º semestre · fev/2026 a dez/2029 (previsão)
-- 🎓 **Técnico em Desenvolvimento de Sistemas** - Etec Fernando Prestes · 3º e último semestre · ago/2025 a dez/2026 (previsão)
+- 🎓 **Técnico em Desenvolvimento de Sistemas** - Etec Fernando Prestes · ago/2025 a dez/2026 (concluído)
 
 - 📜 **Linux Essentials** - Cisco Networking Academy (em andamento)
 - 📜 **HTML e CSS** - Portal Maker (Escola Portal Sorocaba)
