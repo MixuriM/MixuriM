@@ -21,7 +21,7 @@ O que mais me atrai em programação é resolver bugs e problemas. No Elder Web,
 ### 🧓 Elder Web
 
 <a href="https://elder-web.vercel.app"><img src="https://img.shields.io/badge/Site_no_ar-elder--web.vercel.app-000000?style=flat&logo=vercel&logoColor=white" alt="Site no ar: elder-web.vercel.app" height="28"></a>
-<a href="https://github.com/MixuriM/Elder_Web"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Elder__Web-181717?style=flat&logo=github&logoColor=white" alt="Repositório Elder_Web" height="28"></a>
+<img src="https://img.shields.io/badge/C%C3%B3digo-reposit%C3%B3rio_privado-6e7681?style=flat&logo=github&logoColor=white" alt="Código em repositório privado" height="28">
 
 Aplicação web de gestão de cuidados de idosos que reúne três perfis (idoso, cuidador e familiar) com permissões por vínculo. É o meu TCC na Etec, em uma equipe de 3 que eu lidero. Fiz o backend, o banco e a infraestrutura, e contribuí também no frontend. Integro e reviso os PRs do time.
 
@@ -30,10 +30,12 @@ Aplicação web de gestão de cuidados de idosos que reúne três perfis (idoso,
 - **Qualidade:** CI no GitHub Actions com `npm audit` e mais de 4 mil testes (Jest, Testing Library, Playwright e axe para acessibilidade)
 - **Deploy:** Vercel (frontend), Render com Docker (backend) e Azure SQL (banco)
 
+> O repositório é privado por ser um trabalho acadêmico. Se quiser ver o código, a arquitetura ou os testes rodando, é só pedir pelo [e-mail](mailto:marcospauloesgalhacastelli@gmail.com) ou pelo [LinkedIn](https://linkedin.com/in/marcos-castelli-dev).
+>
 > O backend roda no plano gratuito do Render, então o primeiro acesso pode levar alguns segundos.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MixuriM/Elder_Web/main/docs/img/landing-desktop.webp" alt="Página inicial do Elder Web" width="620">
+  <img src="assets/elder-web-landing.webp" alt="Página inicial do Elder Web" width="620">
 </p>
 
 ### 🐧 Nexus OS
